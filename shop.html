@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIVET | Catalog Collection</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#0a0a0a] text-white font-['Plus_Jakarta_Sans']">
+
+    <nav class="flex justify-between items-center p-8 max-w-7xl mx-auto">
+        <h1 class="text-2xl font-black tracking-tighter">VIVET<span class="text-red-600">.</span></h1>
+        <div class="hidden md:flex space-x-10 text-sm font-semibold tracking-widest">
+            <a href="index.html" class="hover:text-red-500 transition text-gray-400">HOME</a>
+            <a href="shop.html" class="text-white border-b-2 border-red-600 pb-1">SHOP</a>
+            <a href="cv.html" class="hover:text-red-500 transition text-gray-400">FOUNDER</a>
+            <a href="kontak.html" class="hover:text-red-500 transition text-gray-400">CONTACT</a>
+        </div>
+    </nav>
+
+    <header class="py-12 px-6 text-center">
+        <h2 class="text-4xl font-black tracking-tighter italic mb-2">SEASON ARCHIVE 01</h2>
+        <p class="text-gray-500 uppercase tracking-[0.3em] text-xs">Essential Wear for Daily</p>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 pb-24">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            
+            <div class="group cursor-pointer">
+                <div class="relative aspect-[3/4] overflow-hidden bg-[#111] rounded-2xl mb-4 border border-white/5">
+                    <img src="kaos.jpg" alt="Product" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition duration-500">
+                    <div class="absolute top-4 right-4 bg-red-600 text-[10px] font-bold px-2 py-1 rounded">NEW</div>
+                </div>
+                <h3 class="font-bold text-lg tracking-tight">Kaos VIVET</h3>
+                <p class="text-gray-500 text-sm mb-2">Oversized Fit</p>
+                <p class="text-red-600 font-extrabold">IDR 189.000</p>
+            </div>
+
+            <div class="group cursor-pointer">
+                <div class="relative aspect-[3/4] overflow-hidden bg-[#111] rounded-2xl mb-4 border border-white/5">
+                    <img src="hoodie.jpg" alt="Product" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition duration-500">
+                </div>
+                <h3 class="font-bold text-lg tracking-tight">Hoodie VIVET</h3>
+                <p class="text-gray-500 text-sm mb-2">Heavy Cotton 330gsm</p>
+                <p class="text-red-600 font-extrabold">IDR 349.000</p>
+            </div>
+
+            <div class="group cursor-pointer">
+                <div class="relative aspect-[3/4] overflow-hidden bg-[#111] rounded-2xl mb-4 border border-white/5">
+                    <img src="topi.jpg" alt="Product" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition duration-500">
+                    <div class="absolute top-4 right-4 bg-white text-black text-[10px] font-bold px-2 py-1 rounded">BEST SELLER</div>
+                </div>
+                <h3 class="font-bold text-lg tracking-tight">Topi VIVET</h3>
+                <p class="text-gray-500 text-sm mb-2">Art Series Edition</p>
+                <p class="text-red-600 font-extrabold">IDR 215.000</p>
+            </div>
+
+            <div class="group cursor-pointer">
+                <div class="relative aspect-[3/4] overflow-hidden bg-[#111] rounded-2xl mb-4 border border-white/5">
+                    <img src="soldout.png" alt="Product" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition duration-500">
+                </div>
+                <h3 class="font-bold text-lg tracking-tight">VIVET</h3>
+                <p class="text-gray-500 text-sm mb-2">Currently Unavailable</p>
+                <p class="text-red-600 font-extrabold">SOLD OUT</p>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="py-10 text-center text-[10px] text-gray-700 tracking-[0.5em] uppercase border-t border-white/5">
+        &copy; Vivet Studio 2026 / All Rights Reserved.
+    </footer>
+
+</body>
+</html>
